@@ -92,7 +92,9 @@ header nav [aria-current] { color: var(--color-accent); border-bottom: 3px solid
 main h1 { font-size: clamp(2.4rem, 5vw, 4.5rem); }
 .intro, .split { display: grid; gap: 2rem; }
 .intro { padding-block: 2rem; align-items: center; }
-.intro h1 { font-size: clamp(2.6rem, 5.85vw, 5rem); line-height: .99; letter-spacing: -.065em; }
+.intro > div { container-type: inline-size; }
+.intro .hero-description { font-size: clamp(.875rem, 4.8cqw, 1.5rem); letter-spacing: -.03em; text-wrap: balance; }
+.intro h1 { font-size: clamp(1.75rem, 10.2cqw, 4.4rem); line-height: .99; letter-spacing: -.065em; }
 .eyebrow { color: var(--color-accent); font-weight: 750; margin-bottom: .8rem; }
 .intro img { width: 100%; aspect-ratio: 1.7; object-fit: cover; border-radius: .75rem; }
 .action {
