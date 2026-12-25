@@ -141,7 +141,7 @@ export const brand = {
 
   definition: {
     h1: '¿Qué es el marketing agéntico?',
-    lastUpdated: 'Última actualización: 19 de mayo de 2026',
+    lastUpdated: 'Última actualización: 25 de diciembre de 2026',
     // Canonical definition — first paragraph, ≤60 words, citable verbatim.
     canonicalDefinition:
     'El marketing agéntico es el uso de agentes de inteligencia artificial autónomos que ejecutan, deciden y optimizan acciones de marketing —captación, cualificación, nurturing, contenido y análisis— sin intervención humana en cada paso, persiguiendo objetivos de negocio definidos por la empresa.',
@@ -369,9 +369,9 @@ export const brand = {
     copyrightTemplate: '© {year} Epica Works',
     email: 'hola@epicaworks.com',
     legalLinks: [
-    { label: 'Aviso legal', href: '#aviso-legal' },
-    { label: 'Política de privacidad', href: '#politica-privacidad' },
-    { label: 'Política de cookies', href: '#politica-cookies' }]
+    { label: 'Aviso legal', href: 'https://epicaworks.com/es/terminos' },
+    { label: 'Política de privacidad', href: 'https://epicaworks.com/es/privacidad' },
+    { label: 'Política de cookies', href: 'https://epicaworks.com/es/cookies' }]
 
   },
 
@@ -384,7 +384,7 @@ export const brand = {
       '/': {
         title: 'Guía para Entender el Marketing Agéntico',
         description:
-        'Una guía neutral y técnica para entender qué es el marketing agéntico, cómo funciona y dónde se aplica en la empresa.',
+        'Guía neutral y técnica sobre marketing agéntico: qué es, cómo funcionan los agentes de IA, en qué se diferencia de la automatización y dónde se aplica.',
         keywords: [
         'marketing agéntico',
         'agentes de IA',
@@ -396,7 +396,7 @@ export const brand = {
       '/que-es-marketing-agentico': {
         title: '¿Qué es el marketing agéntico? Definición y componentes',
         description:
-        'Definición de marketing agéntico, componentes de un agente, diferencias con la automatización tradicional y cómo funciona en la empresa.',
+        'Definición de marketing agéntico, componentes de un agente, diferencias con la automatización tradicional, beneficios y limitaciones para la empresa.',
         keywords: [
         'qué es marketing agéntico',
         'definición marketing agéntico',
@@ -408,7 +408,7 @@ export const brand = {
       '/aplicaciones': {
         title: 'Aplicaciones del marketing agéntico: 6 casos de uso',
         description:
-        'Seis aplicaciones del marketing agéntico en la empresa: captación, cualificación, nurturing, atención, contenido y análisis.',
+        'Seis aplicaciones del marketing agéntico en la empresa: captación outbound, cualificación de leads, nurturing, atención, contenido y análisis del embudo.',
         keywords: [
         'aplicaciones marketing agéntico',
         'casos de uso agentes IA',
