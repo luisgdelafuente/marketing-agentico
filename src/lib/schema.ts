@@ -49,7 +49,7 @@ export function buildArticleSchema() {
     description: brand.definition.canonicalDefinition,
     inLanguage: 'es-ES',
     datePublished: '2026-05-19',
-    dateModified: '2026-05-19',
+    dateModified: '2026-12-25',
     mainEntityOfPage: `${BASE}/que-es-marketing-agentico`,
     author: {
       '@type': 'Organization',
