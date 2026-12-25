@@ -430,9 +430,9 @@ El marketing agéntico es el uso de agentes de inteligencia artificial autónomo
 
 ## Páginas
 
-- / — Página de inicio. Definición breve, cómo funciona, aplicaciones destacadas y preguntas frecuentes.
-- /que-es-marketing-agentico — Guía extensa: definición, componentes de un agente, comparativa con la automatización tradicional, funcionamiento, beneficios, limitaciones y glosario.
-- /aplicaciones — Seis aplicaciones del marketing agéntico: captación outbound autónoma, cualificación inbound de leads, nurturing personalizado, atención conversacional, generación y optimización de contenido, reporting y análisis agéntico.
+- [Inicio](${siteUrl}/): Definición breve, cómo funciona, aplicaciones destacadas y preguntas frecuentes.
+- [¿Qué es el marketing agéntico?](${siteUrl}/que-es-marketing-agentico): Guía extensa con definición, componentes de un agente, comparativa con la automatización tradicional, funcionamiento, beneficios, limitaciones y glosario.
+- [Aplicaciones](${siteUrl}/aplicaciones): Seis aplicaciones del marketing agéntico: captación outbound autónoma, cualificación inbound de leads, nurturing personalizado, atención conversacional, generación y optimización de contenido, reporting y análisis agéntico.
 
 ## Contacto
 
