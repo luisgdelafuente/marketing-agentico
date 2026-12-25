@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Icon } from '../shared/Icon';
 import { ChevronDownIcon } from 'lucide-react';
 type ApplicationCardProps = {

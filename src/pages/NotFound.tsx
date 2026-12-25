@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { Container } from '../components/shared/Container';
 import { SeoHead } from '../components/shared/SeoHead';

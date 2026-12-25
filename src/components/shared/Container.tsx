@@ -1,4 +1,3 @@
-import React from 'react';
 type ContainerProps = {
   children: React.ReactNode;
   className?: string;
@@ -15,7 +14,7 @@ export function Container({
 }: ContainerProps) {
   const Tag = as as keyof JSX.IntrinsicElements;
   return (
-    <Tag className={`w-full mx-auto max-w-6xl px-6 md:px-8 ${className}`}>
+    <Tag className={`w-full mx-auto max-w-[1400px] px-5 md:px-[4vw] ${className}`}>
       {children}
     </Tag>);
 

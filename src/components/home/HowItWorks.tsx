@@ -1,4 +1,3 @@
-import React from 'react';
 import { Container } from '../shared/Container';
 import { brand } from '../../brand';
 export function HowItWorks() {
@@ -8,7 +7,7 @@ export function HowItWorks() {
       aria-labelledby="how-heading"
       className="w-full border-b border-border">
       
-      <Container className="py-16 md:py-24">
+      <Container className="py-12 md:py-16">
         <div className="max-w-3xl">
           <h2
             id="how-heading"
@@ -27,7 +26,7 @@ export function HowItWorks() {
             key={step.number}
             className="flex flex-col gap-3 bg-surface1 p-8">
             
-              <span className="font-mono text-sm text-accent">
+              <span className="font-bold text-2xl text-accent">
                 {step.number}
               </span>
               <h3 className="text-xl font-semibold tracking-tight text-text-primary">

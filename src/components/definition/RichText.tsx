@@ -1,4 +1,4 @@
-import React, { Fragment } from 'react';
+import { Fragment } from 'react';
 /**
  * Minimal markdown-bold renderer. Converts **text** into <strong>text</strong>.
  * Keeps the rest of the string untouched. Used so brand.ts copy can carry

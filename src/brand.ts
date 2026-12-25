@@ -2,6 +2,8 @@
 // NO hardcoded brand or copy strings should appear anywhere else in the codebase.
 // All content is in es-ES (Spain Spanish).
 
+const siteUrl = import.meta.env.VITE_SITE_URL || (typeof window === 'undefined' ? '' : window.location.origin);
+
 export const statusEnum = ['borrador', 'publicado', 'archivado'] as const;
 export type Status = (typeof statusEnum)[number];
 
@@ -9,8 +11,7 @@ export const brand = {
   site: {
     title: 'Marketing Agéntico',
     locale: 'es_ES',
-    ogImage:
-    'https://agenticmarketing.in/wp-content/uploads/2023/07/Logo-agentic-markeitng.png',
+    logo: '/mark.svg',
     operator: {
       name: 'Epica Works',
       email: 'hola@epicaworks.com'
@@ -375,10 +376,9 @@ export const brand = {
   },
 
   seo: {
-    baseUrl: 'https://marketing-agentico.example',
+    baseUrl: siteUrl,
     siteName: 'Marketing Agéntico',
-    defaultOgImage:
-    'https://agenticmarketing.in/wp-content/uploads/2023/07/Logo-agentic-markeitng.png',
+    defaultOgImage: '/equipo.jpg',
     twitterCard: 'summary_large_image',
     perRoute: {
       '/': {
@@ -417,33 +417,9 @@ export const brand = {
 
       }
     },
-    // Static-file payloads — when porting to Next.js, write robotsTxt to /public/robots.txt
-    // and sitemapXml to /public/sitemap.xml (or generate from /app/robots.ts and /app/sitemap.ts).
     robotsTxt: `User-agent: *
 Allow: /
-
-Sitemap: https://marketing-agentico.example/sitemap.xml
-`,
-    sitemapXml: `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://marketing-agentico.example/</loc>
-    <lastmod>2026-05-19</lastmod>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://marketing-agentico.example/que-es-marketing-agentico</loc>
-    <lastmod>2026-05-19</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://marketing-agentico.example/aplicaciones</loc>
-    <lastmod>2026-05-19</lastmod>
-    <priority>0.8</priority>
-  </url>
-</urlset>
-`,
-    // Markdown summary for AI crawlers. When porting, write this to /public/llms.txt.
+${siteUrl ? '\nSitemap: ' + siteUrl + '/sitemap.xml\n' : ''}`,
     llmsTxt: `# Marketing Agéntico
 
 Recurso de referencia, en español, sobre marketing agéntico: qué es, cómo funciona y dónde se aplica en la empresa.
@@ -469,16 +445,16 @@ Recurso editado por Epica Works, especialistas en marketing agéntico.
   },
 
   colors: {
-    bg: '#0A0A0F',
-    surface1: '#14141B',
-    surface2: '#1C1C26',
-    border: '#2A2A35',
-    borderHover: '#3B82F6',
-    accent: '#3B82F6',
-    accentMuted: '#2563EB',
-    textPrimary: '#F5F5F7',
-    textSecondary: '#A1A1AA',
-    textTertiary: '#6B7280',
+    bg: '#F8FBFF',
+    surface1: '#FFFFFF',
+    surface2: '#E2EDFF',
+    border: '#ABBDD6',
+    borderHover: '#184FED',
+    accent: '#184FED',
+    accentMuted: '#103ABA',
+    textPrimary: '#081630',
+    textSecondary: '#374459',
+    textTertiary: '#52617A',
     danger: '#DC2626'
   }
 } as const;

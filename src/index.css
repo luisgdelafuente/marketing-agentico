@@ -1,6 +1,4 @@
 /* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
 /* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
@@ -8,16 +6,22 @@
 
 /* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
 
+@font-face {
+  font-family: "Inter Variable";
+  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
 :root {
-  --color-bg: #0A0A0F;
-  --color-surface-1: #14141B;
-  --color-surface-2: #1C1C26;
-  --color-border: #2A2A35;
-  --color-accent: #3B82F6;
-  --color-accent-muted: #2563EB;
-  --color-text-primary: #F5F5F7;
-  --color-text-secondary: #A1A1AA;
-  --color-text-tertiary: #6B7280;
+  --color-bg: #F8FBFF;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E2EDFF;
+  --color-border: #ABBDD6;
+  --color-accent: #184FED;
+  --color-accent-muted: #103ABA;
+  --color-text-primary: #081630;
+  --color-text-secondary: #374459;
+  --color-text-tertiary: #52617A;
   --color-danger: #DC2626;
 }
 html {
@@ -30,28 +34,18 @@ html {
 body {
   background-color: var(--color-bg);
   color: var(--color-text-primary);
-  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-family: 'Inter Variable', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
   font-feature-settings: 'cv11', 'ss01';
   line-height: 1.6;
 }
 ::selection {
   background-color: rgba(59, 130, 246, 0.35);
-  color: #ffffff;
+  color: var(--color-text-primary);
 }
 /* Focus ring — used by interactive elements */
 .focus-ring:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
-}
-/* Subtle fade-in animation, opt-in via [data-reveal] */
-[data-reveal] {
-  opacity: 0;
-  transform: translateY(8px);
-  transition: opacity 600ms cubic-bezier(0.16, 1, 0.3, 1), transform 600ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-[data-reveal].is-visible {
-  opacity: 1;
-  transform: translateY(0);
 }
 /* Long-form prose readability */
 .prose-editorial p {
@@ -83,4 +77,59 @@ body {
   width: 6px;
   height: 1px;
   background-color: var(--color-accent);
+}
+
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 4px; }
+.wordmark, main h1, main h2 {
+  font-weight: 820;
+  letter-spacing: -.052em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.wordmark { font-size: clamp(1.05rem, 2vw, 1.65rem); }
+header nav a { font-size: 1.075rem; font-weight: 700; }
+header nav [aria-current] { color: var(--color-accent); border-bottom: 3px solid; }
+main h1 { font-size: clamp(2.4rem, 5vw, 4.5rem); }
+.intro, .split { display: grid; gap: 2rem; }
+.intro { padding-block: 2rem; align-items: center; }
+.intro h1 { font-size: clamp(2.6rem, 5.85vw, 5rem); line-height: .99; letter-spacing: -.065em; }
+.eyebrow { color: var(--color-accent); font-weight: 750; margin-bottom: .8rem; }
+.intro img { width: 100%; aspect-ratio: 1.7; object-fit: cover; border-radius: .75rem; }
+.action {
+  display: inline-flex; align-items: center; gap: .75rem; border-radius: 2rem;
+  padding: .8rem 1.35rem; background: var(--color-accent); color: white; font-weight: 700;
+}
+.action:hover { background: var(--color-accent-muted); }
+.comparison { margin: 1.25rem 0; border: 1px solid var(--color-border); border-radius: .875rem; overflow: hidden; }
+.comparison table { width: 100%; text-align: left; }
+.comparison :is(th,td) { padding: .8rem 1.15rem; vertical-align: middle; }
+.comparison tr > * + * { border-left: 1px solid var(--color-border); }
+.comparison tbody tr { border-top: 1px solid var(--color-border); }
+.comparison tr > :nth-child(2), .case[open] { background: var(--color-surface-2); }
+.comparison thead th { font-size: 1.16rem; letter-spacing: -.035em; }
+.comparison thead th:nth-child(2) { color: var(--color-accent-muted); }
+.case { border-bottom: 1px solid var(--color-border); padding: 1rem; }
+.case[open] { border-radius: .75rem; border-color: transparent; }
+.case summary { display: flex; gap: 1rem; align-items: center; cursor: pointer; font-weight: 750; font-size: 1.15rem; letter-spacing: -.035em; }
+.case summary::-webkit-details-marker { display: none; }
+.case summary:hover { color: var(--color-accent-muted); }
+.case[open] svg { transform: rotate(45deg); }
+.case p { margin: .65rem 0 0 2.1rem; color: var(--color-text-secondary); }
+@media (min-width: 860px) {
+  .intro { grid-template-columns: 54% 42%; gap: 4%; }
+  .intro img { height: 100%; max-height: 24rem; }
+  .split { grid-template-columns: 36% 58%; gap: 6%; }
+}
+@media (max-width: 740px) {
+  .comparison tr { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .comparison thead th:first-child { position: absolute; clip-path: inset(50%); }
+  .comparison tbody th { grid-column: span 2; border-bottom: 1px solid var(--color-border); }
+  .comparison :is(td,th), .comparison thead th { font-size: .9rem; padding: .65rem; overflow-wrap: anywhere; }
+  .comparison tr > :nth-child(2) { border-left: 0; }
+  .case { padding: 1rem .65rem; }
+  .case summary { gap: .6rem; font-size: 1.05rem; }
+  .case p { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

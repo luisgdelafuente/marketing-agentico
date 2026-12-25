@@ -8,7 +8,7 @@ export function buildOrganizationSchema() {
     '@type': 'Organization',
     name: brand.site.title,
     url: BASE,
-    logo: `${BASE}${brand.site.ogImage}`,
+    logo: `${BASE}${brand.site.logo}`,
     parentOrganization: {
       '@type': 'Organization',
       name: brand.site.operator.name

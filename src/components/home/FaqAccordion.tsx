@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Container } from '../shared/Container';
 import { brand } from '../../brand';
 import { ChevronDownIcon } from 'lucide-react';
@@ -10,7 +10,7 @@ export function FaqAccordion() {
       aria-labelledby="faq-heading"
       className="w-full border-b border-border">
       
-      <Container className="py-16 md:py-24">
+      <Container className="split py-12 md:py-16">
         <div className="max-w-3xl">
           <h2
             id="faq-heading"
@@ -23,7 +23,7 @@ export function FaqAccordion() {
           </p>
         </div>
 
-        <div className="mt-12 max-w-3xl divide-y divide-border border-y border-border">
+        <div className="max-w-3xl divide-y divide-border border-y border-border">
           {faq.items.map((item, idx) => {
             const isOpen = openIndex === idx;
             const buttonId = `faq-button-${idx}`;

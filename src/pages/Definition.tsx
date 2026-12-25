@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 import { SeoHead } from '../components/shared/SeoHead';
 import { Container } from '../components/shared/Container';
 import { DefinitionHero } from '../components/definition/DefinitionHero';
@@ -43,7 +43,7 @@ export function Definition() {
       
       <DefinitionHero />
       <article className="w-full">
-        <Container className="py-16 md:py-24">
+        <Container className="py-12 md:py-16">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             <aside className="lg:col-span-3">
               <DefinitionTOC />

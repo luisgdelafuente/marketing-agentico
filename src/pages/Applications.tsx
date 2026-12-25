@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 import { SeoHead } from '../components/shared/SeoHead';
 import { Container } from '../components/shared/Container';
 import { ApplicationsHero } from '../components/applications/ApplicationsHero';
@@ -36,7 +36,7 @@ export function Applications() {
       
       <ApplicationsHero />
       <section aria-label="Listado de aplicaciones" className="w-full">
-        <Container className="py-16 md:py-24">
+        <Container className="py-12 md:py-16">
           <ul className="grid grid-cols-1 gap-5 md:grid-cols-2">
             {brand.applications.items.map((item, idx) =>
             <li key={item.title}>
