@@ -14,7 +14,7 @@ export function Hero() {
         <div>
           <p className="eyebrow">{hero.eyebrow}</p>
           <h1>{brand.definition.h1}</h1>
-          <p className="mt-5 text-lg md:text-2xl text-text-secondary">{hero.definitionLine}</p>
+          <p className="hero-description mt-5 text-text-secondary">{hero.definitionLine}</p>
         </div>
         <img src="/equipo.webp" alt="" width="1050" height="700" />
       </div>
