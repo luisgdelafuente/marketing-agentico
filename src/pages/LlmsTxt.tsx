@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { brand } from '../brand';
 /**
  * Renders the llms.txt payload at /llms.txt for AI crawlers.

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { Wordmark } from './Wordmark';
 import { Container } from './Container';
@@ -7,15 +7,15 @@ import { MenuIcon, XIcon } from 'lucide-react';
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border bg-bg/85 backdrop-blur-md">
+    <header className="sticky top-0 z-40 w-full border-b border-border bg-bg backdrop-blur-md">
       <Container>
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-16 md:h-20 items-center justify-between">
           <Link
             to="/"
             className="focus-ring rounded-sm"
             aria-label={brand.site.title}>
             
-            <Wordmark size="md" />
+            <Wordmark />
           </Link>
 
           <nav aria-label="Navegación principal" className="hidden md:block">

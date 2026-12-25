@@ -21,7 +21,7 @@ export default {
       },
       fontFamily: {
         sans: [
-          'Inter',
+          'Inter Variable',
           'system-ui',
           '-apple-system',
           'Segoe UI',

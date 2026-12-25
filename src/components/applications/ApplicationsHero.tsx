@@ -1,10 +1,9 @@
-import React from 'react';
 import { Container } from '../shared/Container';
 import { brand } from '../../brand';
 export function ApplicationsHero() {
   return (
     <header className="w-full border-b border-border bg-surface1/30">
-      <Container className="py-16 md:py-24">
+      <Container className="py-12 md:py-16">
         <p className="text-xs uppercase tracking-wider text-text-tertiary">
           Casos de uso
         </p>

@@ -1,4 +1,3 @@
-import React from 'react';
 import { RichText } from './RichText';
 import { ComparisonTable } from './ComparisonTable';
 type Section = {

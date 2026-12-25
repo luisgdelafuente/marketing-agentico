@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import { SiteHeader } from './components/shared/SiteHeader';
 import { SiteFooter } from './components/shared/SiteFooter';
 import { SeoHead } from './components/shared/SeoHead';
@@ -10,13 +10,14 @@ import { Applications } from './pages/Applications';
 import { LlmsTxt } from './pages/LlmsTxt';
 import { NotFound } from './pages/NotFound';
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   useEffect(() => {
+    if (hash) return;
     window.scrollTo({
       top: 0,
       behavior: 'instant' as ScrollBehavior
     });
-  }, [pathname]);
+  }, [pathname, hash]);
   return null;
 }
 function Layout({ children }: {children: React.ReactNode;}) {
@@ -34,9 +35,9 @@ export function App() {
     []
   );
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
-      <SeoHead jsonLd={globalJsonLd} jsonLdId="global-schema" persistent />
+      <SeoHead jsonLd={globalJsonLd} jsonLdId="global-schema" />
       <Routes>
         <Route
           path="/"
@@ -72,6 +73,6 @@ export function App() {
           } />
         
       </Routes>
-    </BrowserRouter>);
+    </>);
 
 }

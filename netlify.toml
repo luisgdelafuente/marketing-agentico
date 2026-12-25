@@ -1,18 +1,11 @@
 
 
-# Netlify deployment config for the Marketing Agéntico React SPA.
-# Drop this file at the repo root and connect the repo to Netlify — no extra setup required.
+# Netlify deployment config for the Marketing Agéntico static site.
 
 [build]
   command = "npm run build"
   publish = "dist"
 
-# Client-side routing fallback: every unknown path serves index.html so
-# react-router-dom can resolve the route. Must be the LAST redirect rule.
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
 
 # Security and caching headers.
 [[headers]]

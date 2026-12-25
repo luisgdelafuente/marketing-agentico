@@ -1,4 +1,3 @@
-import React from 'react';
 import {
   SendIcon,
   FilterIcon,
@@ -6,9 +5,9 @@ import {
   BarChart3Icon,
   MessageSquareIcon,
   PenSquareIcon,
-  BoxIcon } from
+  type LucideIcon } from
 'lucide-react';
-const REGISTRY: Record<string, BoxIcon> = {
+const REGISTRY: Record<string, LucideIcon> = {
   send: SendIcon,
   filter: FilterIcon,
   sparkles: SparklesIcon,
