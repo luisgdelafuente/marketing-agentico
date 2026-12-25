@@ -16,7 +16,7 @@ export function Hero() {
           <h1>{brand.definition.h1}</h1>
           <p className="hero-description mt-5 text-text-secondary">{hero.definitionLine}</p>
         </div>
-        <img src="/equipo.webp" alt="" width="1050" height="700" />
+        <img src="/consulta.svg" alt={hero.illustrationAlt} width="640" height="420" />
       </div>
       <h2 className="text-2xl md:text-3xl">{comparison.h2}</h2>
       <ComparisonTable {...comparison.comparisonTable} />

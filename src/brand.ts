@@ -32,6 +32,7 @@ export const brand = {
   home: {
     hero: {
       eyebrow: 'Recurso de referencia',
+      illustrationAlt: 'Ante una consulta, el agente de IA puede proponer una reunión o enviar una guía.',
       // Definitional headline — reads as a definition, not a sales claim.
       definitionLine:
       'Tú defines las metas y los límites. Los agentes de IA ejecutan y ajustan campañas.',
@@ -380,7 +381,7 @@ export const brand = {
   seo: {
     baseUrl: siteUrl,
     siteName: 'Marketing Agéntico',
-    defaultOgImage: '/equipo.jpg',
+    defaultOgImage: '/consulta-social.png',
     twitterCard: 'summary_large_image',
     perRoute: {
       '/': {

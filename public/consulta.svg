@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" aria-labelledby="title">
+<title id="title">Ante una consulta, el agente de IA puede proponer una reunión o enviar una guía.</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#ebf5ff"/><stop offset="1" stop-color="#ccdeff"/></linearGradient>
+ <linearGradient id="ink" x2=".45" y2="1"><stop stop-color="#488dff"/><stop offset=".6" stop-color="#184fed"/><stop offset="1" stop-color="#0631bc"/></linearGradient>
+ <linearGradient id="ice" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bcd6ff"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.25" fill="#6c92d7" opacity=".38"/></pattern>
+ <filter id="shadow" x="-60%" y="-70%" width="220%" height="260%"><feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#193e9f" flood-opacity=".22"/></filter>
+</defs>
+<rect width="640" height="420" rx="22" fill="url(#sky)"/>
+<rect width="640" height="420" rx="22" fill="url(#dots)"/>
+<g fill="none" stroke="#184fed" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M140 198H237m-11-10 11 10-11 10"/>
+ <path d="M342 198H375Q405 198 405 168V114Q405 84 435 84H464m-11-10 11 10-11 10"/>
+ <path stroke-dasharray="6 10" d="M374 198Q405 198 405 228V270Q405 300 435 300H464"/>
+ <path d="M453 290l11 10-11 10"/>
+</g>
+<g transform="translate(95 197) rotate(-8)" filter="url(#shadow)">
+ <rect x="-56" y="-35" width="112" height="75" rx="13" fill="#3657af"/>
+ <rect x="-56" y="-40" width="112" height="75" rx="13" fill="url(#ice)"/>
+ <path d="M-52 31L-8-6Q0-12 8-6L52 31" fill="url(#ice)" stroke="#aac4f6" stroke-width="2"/>
+ <path d="M-55-32L-8 6Q0 12 8 6L55-32Q55-40 42-40H-42Q-55-40-55-32" fill="#fff"/>
+ <circle cx="48" cy="-35" r="16" fill="#ff622e" stroke="white" stroke-width="4"/>
+</g>
+<g transform="translate(294 198)">
+ <circle r="82" fill="#184fed" fill-opacity=".08" stroke="#184fed" stroke-opacity=".35"/>
+ <circle r="69" fill="#184fed" fill-opacity=".12"/>
+ <circle cy="5" r="56" fill="#082889" filter="url(#shadow)"/>
+ <circle r="56" fill="url(#ink)" stroke="#689fff" stroke-width="2"/>
+ <path transform="translate(-32 -32) scale(1.85)" fill="white" d="M0 32L12 2H21L9 32ZM14 32L24 7L34 32H25L24 26H23L21 32Z"/>
+</g>
+<g transform="translate(536 83) rotate(7)" filter="url(#shadow)">
+ <rect x="-48" y="-35" width="96" height="82" rx="12" fill="#769fea"/>
+ <rect x="-48" y="-41" width="96" height="82" rx="12" fill="white"/>
+ <path d="M-48-14V-29Q-48-41-36-41H36Q48-41 48-29V-14" fill="url(#ink)"/>
+ <path d="M-26-49v17M26-49v17" stroke="#081630" stroke-width="8" stroke-linecap="round"/>
+ <path d="M-18 10l13 12 23-25" stroke="#184fed" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(535 295) rotate(-7)" filter="url(#shadow)">
+ <rect x="-33" y="-45" width="78" height="94" rx="7" fill="#0c3298"/>
+ <rect x="-40" y="-47" width="80" height="93" rx="7" fill="white"/>
+ <rect x="-42" y="-53" width="80" height="92" rx="7" fill="url(#ink)"/>
+ <path d="M-28-53v92" stroke="#78afff" stroke-width="2"/>
+ <path d="M-15-30h38M-15-19h24" stroke="white" stroke-width="5"/>
+ <path d="M-15 28Q-15-5 25-5Q25 28-15 28" fill="#90dbff"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="700" font-size="24" letter-spacing="-.8" text-anchor="middle" fill="#081630">
+ <text x="95" y="286">Consulta</text><text x="294" y="309">Agente de IA</text>
+ <text x="530" y="173">Agendar cita</text><text x="530" y="389">Enviar guía</text>
+</g>
+</svg>

@@ -18,4 +18,4 @@ Set `VITE_SITE_URL` to the public HTTPS origin before building. Netlify's
 `URL` is used by default. Without either value local previews use relative
 metadata and skip sitemap generation. The build always emits robots.txt and llms.txt.
 
-The homepage and social image use the same [Unsplash photograph](https://images.unsplash.com/photo-1552664730-d307ca884978), served locally.
+The homepage uses public/consulta.svg. Its 1200×630 social preview is public/consulta-social.png.
