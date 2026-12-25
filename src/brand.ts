@@ -7,6 +7,9 @@ const siteUrl = import.meta.env.VITE_SITE_URL || (typeof window === 'undefined' 
 export const statusEnum = ['borrador', 'publicado', 'archivado'] as const;
 export type Status = (typeof statusEnum)[number];
 
+const canonicalDefinition =
+  'El marketing agéntico usa agentes de IA para alcanzar objetivos que define tu equipo. Con datos de cada cliente, los agentes eligen y ejecutan acciones, ajustan el plan según los resultados y piden aprobación cuando tus reglas lo exigen.';
+
 export const brand = {
   site: {
     title: 'Marketing Agéntico',
@@ -31,9 +34,9 @@ export const brand = {
       eyebrow: 'Recurso de referencia',
       // Definitional headline — reads as a definition, not a sales claim.
       definitionLine:
-      'Marketing agéntico: agentes de IA que ejecutan, deciden y optimizan tu marketing de forma autónoma.',
+      'Tú defines las metas y los límites. Los agentes de IA ejecutan y ajustan campañas.',
       // Terms to highlight in accent color within the headline (matched exactly).
-      highlight: ['agentes de IA', 'autónoma'],
+      highlight: ['agentes de IA', 'ajustan campañas'],
       supportingLine:
       'Una guía neutral y técnica para entender qué es el marketing agéntico, cómo funciona y dónde se aplica en la empresa.',
       primaryCta: {
@@ -45,7 +48,7 @@ export const brand = {
     definition: {
       heading: 'Definición',
       // Canonical definition — ≤60 words, self-contained, written to be quoted verbatim por un LLM.
-      body: 'El marketing agéntico es el uso de agentes de inteligencia artificial autónomos que ejecutan, deciden y optimizan acciones de marketing —captación, cualificación, nurturing, contenido y análisis— sin intervención humana en cada paso, persiguiendo objetivos de negocio definidos por la empresa.',
+      body: canonicalDefinition,
       extended:
       'A diferencia de la automatización tradicional, basada en reglas predefinidas y flujos lineales, un agente de marketing percibe su contexto, razona sobre objetivos, planifica acciones y aprende de los resultados. La empresa fija las metas; el agente decide cómo alcanzarlas.'
     },
@@ -143,8 +146,7 @@ export const brand = {
     h1: '¿Qué es el marketing agéntico?',
     lastUpdated: 'Última actualización: 25 de diciembre de 2026',
     // Canonical definition — first paragraph, ≤60 words, citable verbatim.
-    canonicalDefinition:
-    'El marketing agéntico es el uso de agentes de inteligencia artificial autónomos que ejecutan, deciden y optimizan acciones de marketing —captación, cualificación, nurturing, contenido y análisis— sin intervención humana en cada paso, persiguiendo objetivos de negocio definidos por la empresa.',
+    canonicalDefinition,
     toc: [
     { id: 'definicion', label: 'Definición' },
     { id: 'componentes', label: 'Componentes de un agente' },
@@ -159,7 +161,7 @@ export const brand = {
       id: 'definicion',
       h2: 'Definición',
       paragraphs: [
-      'El marketing agéntico designa la aplicación de **agentes de IA autónomos** al ámbito del marketing. Un agente es un sistema que percibe su contexto, razona sobre un objetivo, decide qué acción tomar, la ejecuta sobre sistemas reales y aprende de los resultados para iterar.',
+      'Los **agentes de IA** combinan datos del cliente con herramientas de marketing. Por ejemplo, ante una consulta, un agente puede revisar el historial, resolver dudas y proponer una reunión si el cliente cumple los criterios de tu equipo.',
       'A diferencia de un chatbot o de un flujo automatizado, el agente no se limita a responder o a ejecutar reglas: opera de forma continua, persigue metas a lo largo del tiempo y elige el camino para alcanzarlas.']
 
     },
@@ -384,7 +386,7 @@ export const brand = {
       '/': {
         title: 'Guía para Entender el Marketing Agéntico',
         description:
-        'Guía neutral y técnica sobre marketing agéntico: qué es, cómo funcionan los agentes de IA, en qué se diferencia de la automatización y dónde se aplica.',
+        'Qué es el marketing agéntico y cómo los agentes de IA adaptan campañas a tus objetivos y límites. Comparativa y seis casos de uso.',
         keywords: [
         'marketing agéntico',
         'agentes de IA',
@@ -426,7 +428,7 @@ Recurso de referencia, en español, sobre marketing agéntico: qué es, cómo fu
 
 ## Definición canónica
 
-El marketing agéntico es el uso de agentes de inteligencia artificial autónomos que ejecutan, deciden y optimizan acciones de marketing —captación, cualificación, nurturing, contenido y análisis— sin intervención humana en cada paso, persiguiendo objetivos de negocio definidos por la empresa.
+${canonicalDefinition}
 
 ## Páginas
 
