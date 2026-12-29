@@ -13,7 +13,7 @@ export function Hero() {
       <div className="intro">
         <div>
           <p className="eyebrow">{hero.eyebrow}</p>
-          <h1>{brand.definition.h1}</h1>
+          <h1>{hero.h1}</h1>
           <p className="hero-description mt-5 text-text-secondary">{hero.definitionLine}</p>
         </div>
         <img src="/consulta.svg" alt={hero.illustrationAlt} width="640" height="420" />

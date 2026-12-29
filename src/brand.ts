@@ -15,6 +15,8 @@ export const brand = {
     title: 'Marketing Agéntico',
     locale: 'es_ES',
     logo: '/mark.svg',
+    // Square raster logo for structured data.
+    schemaLogo: '/logo.png',
     operator: {
       name: 'Epica Works',
       email: 'hola@epicaworks.com'
@@ -32,6 +34,7 @@ export const brand = {
   home: {
     hero: {
       eyebrow: 'Recurso de referencia',
+      h1: 'Guía de marketing agéntico',
       illustrationAlt: 'Ante una consulta, el agente de IA puede proponer una reunión o enviar una guía.',
       // Definitional headline — reads as a definition, not a sales claim.
       definitionLine:

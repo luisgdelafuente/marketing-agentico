@@ -8,7 +8,7 @@ export function buildOrganizationSchema() {
     '@type': 'Organization',
     name: brand.site.title,
     url: BASE,
-    logo: `${BASE}${brand.site.logo}`,
+    logo: `${BASE}${brand.site.schemaLogo}`,
     parentOrganization: {
       '@type': 'Organization',
       name: brand.site.operator.name
@@ -80,12 +80,8 @@ export function buildApplicationsItemList() {
     itemListElement: brand.applications.items.map((item, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
-      item: {
-        '@type': 'Service',
-        name: item.title,
-        description: item.summary,
-        serviceType: 'Marketing agéntico'
-      }
+      name: item.title,
+      description: item.summary
     }))
   };
 }
